@@ -2,9 +2,13 @@
   <img src="./assets/logo.png" alt="Hepcat Bot" width="160" />
 </p>
 
-# Hepcat Bot
+# Hepcat Bot (AGY 插件版 / Legacy)
 
-**Hepcat Bot** 是一款轻量、低 Token 消耗、开源的 **Antigravity** QQ 机器人插件，基于 **OneBot v11 / SnowLuma** 协议桥接。内置可视化控制台、人设热切换、200+ 透明 PNG 语义表情包与两步偷图收藏、**SQLite FTS5 + 本地 CPU ONNX 语义向量混合检索**、**DeepSeek 后台记忆整理与智能插话筛选**、多种 **0 主模型 Token 本地互动**，以及非主人会话 `PreToolUse` 安全护栏。
+> [!NOTE]
+> 这是依赖桌面版 **Antigravity IDE 插件 / Sidecar / MCP App** 运行的旧版方案（`v1.4.7`）。
+> **主版本（独立 `agy acp` 网关，免 IDE，同时支持电脑端与手机端，已升级到 `v1.5.2+`）请移步主仓库：[Hepcatw/hepcat-bot](https://github.com/Hepcatw/hepcat-bot)。**
+
+**Hepcat Bot (AGY 插件版)** 是一款轻量、低 Token 消耗、开源的 **Antigravity IDE** QQ 机器人插件，基于 **OneBot v11 / SnowLuma** 协议桥接。内置可视化控制台、人设热切换、200+ 透明 PNG 语义表情包与两步偷图收藏、**SQLite FTS5 + 本地 CPU ONNX 语义向量混合检索**、**DeepSeek 后台记忆整理与智能插话筛选**、多种 **0 主模型 Token 本地互动**，以及非主人会话 `PreToolUse` 安全护栏。
 
 ## 核心特性
 
@@ -65,7 +69,7 @@
 - **macOS / Linux**: `~/.gemini/config/plugins/hepcat-bot`
 
 ```bash
-git clone https://github.com/Hepcatw/hepcat-bot.git ~/.gemini/config/plugins/hepcat-bot
+git clone https://github.com/Hepcatw/hepcat-bot-agy-plugin.git ~/.gemini/config/plugins/hepcat-bot
 ```
 
 重启或重载 Antigravity 插件后，在 Customizations 页面启用 **Hepcat Bot**，即可在侧边栏打开 **Hepcat Bot** 控制台进行配置。
